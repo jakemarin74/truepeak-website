@@ -585,7 +585,6 @@ function page({ title, description, canonical, css, jsonLd, body, ogType = 'webs
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex"><!-- remove on switch day 2027-01-19 -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">

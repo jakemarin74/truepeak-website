@@ -2,8 +2,8 @@
 
 Marketing site for TruePeak (formerly TrueLoad). Plain static HTML, served by GitHub
 Pages from the root of `main` at [truepeakapp.com](https://truepeakapp.com).
-Until switch day (2027-01-19) every page carries `robots noindex` and app links
-still point at app.trueloadapp.com; remove/repoint both on the switch.
+Indexing is open since 2026-12-10 (noindex removed early, by Jake's choice). Until
+switch day (2027-01-19) app links still point at app.trueloadapp.com; repoint them on the switch.
 
 | Page | File |
 |---|---|
